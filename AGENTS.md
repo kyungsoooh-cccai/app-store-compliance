@@ -163,3 +163,13 @@ Priority 5, Social Media and AI Summaries:
 - Never create compliance pull requests using Priority 4 or Priority 5 sources unless verified by a Priority 1 source. Any citation or claim sourced from Priority 4 or 5 must be traceably corroborated by an official publication from Priority 1.
 - A deadline that is postponed, withdrawn, or narrowed is updated in place in `data/regulatory-deadlines.json`, never deleted. Keep the old date and the reason in a `history` note on the entry. A deadline that has passed gets `absorbed_into` naming the doc section that now carries the rule, and `scripts/validate.py` fails a passed entry without one after 7 days.
 - Every deadline carries `source_url` (the source its claim was read from) and `verified_on` (the day that page was last fetched and confirmed to name the instrument). Where the read went through a mirror, an archive, a secondary summary, or a machine record such as the Publications Office CELLAR, say so in `source_note`, never pass it off as primary. `scripts/validate.py` fails an entry missing either field and warns when `verified_on` is older than 180 days.
+
+## 작업 완료 보고 (기본 규칙)
+
+프로젝트나 작업을 끝내면, 마지막 보고를 반드시 아래 세 부분으로 나눠서 알려줘.
+
+1. **실제로 확인한 것** — 직접 실행·테스트·열어보기 등으로 검증한 내용과 그 방법/결과
+2. **확인하지 못한 것** — 검증하지 않았거나 할 수 없었던 부분, 그 이유, 내가 직접 확인해야 할 것
+3. **나 대신 내린 결정** — 내가 지시하지 않았는데 네가 판단해서 정한 것(선택지, 기본값, 가정 등)과 그렇게 정한 이유
+
+확인하지 않은 것을 확인한 것처럼 쓰지 말고, 해당 항목이 없으면 "없음"이라고 적어줘.
